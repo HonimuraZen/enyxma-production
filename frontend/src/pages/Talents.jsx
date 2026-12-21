@@ -2,9 +2,8 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Radio } from "lucide-react";
 import { api } from "@/lib/api";
-import TalentCard from "@/components/TalentCard";
-import { Reveal } from "@/components/Reveal";
-import { KineticTitle } from "@/components/Reveal";
+import TalentCard from "@/components/ui/TalentCard";
+import { Reveal, KineticTitle } from "@/components/ui/Reveal";
 
 export default function Talents() {
   const { data: talents = [], isLoading } = useQuery({ queryKey: ["talents"], queryFn: async () => (await api.get("/talents")).data });
