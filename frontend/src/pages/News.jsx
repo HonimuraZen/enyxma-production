@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { ArrowLeft, CalendarDays, Clock } from "lucide-react";
 import { api, fileUrl, fmtDate } from "@/lib/api";
-import { Reveal, KineticTitle } from "@/components/Reveal";
+import { Reveal, KineticTitle } from "@/components/ui/Reveal";
 
 export function NewsList() {
   const { data: news = [] } = useQuery({ queryKey: ["news"], queryFn: async () => (await api.get("/news")).data });
