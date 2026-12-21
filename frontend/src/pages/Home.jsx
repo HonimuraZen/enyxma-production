@@ -5,9 +5,9 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, Play, Radio, CalendarDays, Clock } from "lucide-react";
 import { useSite } from "@/context/SiteContext";
 import { api, fileUrl, fmtDate } from "@/lib/api";
-import { KineticTitle, Reveal, SectionHeading } from "@/components/Reveal";
-import TalentCard from "@/components/TalentCard";
-import MarqueeRibbon from "@/components/MarqueeRibbon";
+import { KineticTitle, Reveal, SectionHeading } from "@/components/ui/Reveal";
+import TalentCard from "@/components/ui/TalentCard";
+import MarqueeRibbon from "@/components/ui/MarqueenRibbon";
 
 export default function Home() {
   const site = useSite();
