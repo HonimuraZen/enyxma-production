@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { useAuth } from "@clerk/react";
 import { useQuery } from "@tanstack/react-query";
 import { Mic2, Newspaper, ShoppingBag, Music, UserCheck, MessageSquareHeart, FolderOpen } from "lucide-react";
