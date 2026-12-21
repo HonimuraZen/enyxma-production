@@ -1,0 +1,260 @@
+{
+  "project_name": "VALKYRIE.ID - Virtual Idol & VTuber Production Agency",
+  "design_concept": "Modern Japanese VTuber Agency – Dark Anime Aesthetic (Neo-Shinjuku Cyber Noir with Hololive ID Energy)",
+  "language": "id",
+  "theme": "dark",
+  "persona": "E1 Top 1% Creative Direction - Kinetic Anime Web Experience with Editorial Cyberpunk Tension",
+  "brand_identity": {
+    "agency_name": "VALKYRIE.ID",
+    "japanese_tag": "ヴァルキリー・アイディー プロダクション",
+    "tagline": "Membawa Dimensi Maya Menembus Cakrawala Nyata.",
+    "sub_tagline": "Agensi VTuber Virtual Idol Generasi Baru Indonesia x Jepang dengan Estetika Cyber Noir Berkelas Dunia.",
+    "generations": [
+      { "id": "gen-1", "code": "GENESIS: 01", "name": "Eclipse Valkyries", "tagline": "Tiga pelopor penjaga dimensi kegelapan digital" },
+      { "id": "gen-2", "code": "NEO: 02", "name": "Cyber Reverie", "tagline": "Harmoni melodi dan glitch masa depan" }
+    ]
+  },
+  "typography": {
+    "font_pairings": {
+      "display_heading": "Syne, 'Cinzel Decorative', 'Outfit', sans-serif",
+      "japanese_kana_kanji": "'Noto Sans JP', 'Zen Kaku Gothic New', sans-serif",
+      "monospace_tech": "'JetBrains Mono', 'Space Mono', monospace",
+      "body_text": "'Plus Jakarta Sans', sans-serif"
+    },
+    "font_sources": [
+      "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;900&family=JetBrains+Mono:wght@400;600;800&family=Noto+Sans+JP:wght@400;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800;900&display=swap"
+    ],
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter uppercase leading-[0.95]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight uppercase",
+      "section_h3": "text-xl sm:text-2xl font-bold tracking-tight",
+      "kicker_overline": "text-xs font-mono tracking-[0.25em] text-cyan-400 uppercase",
+      "body": "text-sm sm:text-base font-normal leading-relaxed text-zinc-300",
+      "japanese_accent": "text-xs font-mono tracking-[0.3em] opacity-80"
+    }
+  },
+  "colors": {
+    "background": {
+      "void": "#06070B",
+      "obsidian": "#0A0D14",
+      "panel": "#0E131F",
+      "elevated": "#141B2C",
+      "glass": "rgba(10, 13, 20, 0.75)"
+    },
+    "accents": {
+      "cyber_cyan": "#00F0FF",
+      "neon_crimson": "#FF1744",
+      "tokyo_violet": "#A855F7",
+      "solar_amber": "#FFB300",
+      "acid_emerald": "#00E676"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.08)",
+      "medium": "rgba(255, 255, 255, 0.16)",
+      "cyan_glow": "rgba(0, 240, 255, 0.35)",
+      "crimson_glow": "rgba(255, 23, 68, 0.35)"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#64748B",
+      "glow": "#00F0FF"
+    }
+  },
+  "visual_enhancers": {
+    "halftone_grid": "background-image: radial-gradient(rgba(0, 240, 255, 0.12) 1px, transparent 1px); background-size: 24px 24px;",
+    "crt_scanlines": "linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06))",
+    "corner_brackets": "Subtle HUD sci-fi corner markers (1px L-brackets on card hovers)",
+    "noise_texture": "Subtle noise filter overlay (3% opacity) on dark surfaces to prevent digital flatness",
+    "glassmorphism": "backdrop-blur-xl bg-obsidian/80 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)]"
+  },
+  "image_urls": {
+    "agency_hero_banners": [
+      {
+        "url": "https://images.unsplash.com/photo-1536901766856-5d45744cd180?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjB0b2t5byUyMG5lb24lMjBhbGxleXxlbnwwfHx8fDE3OTc4MjcyNzV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Cyberpunk Tokyo Neon Street with Red Taxi and glowing Kanji signs - Hero Atmosphere Backing",
+        "category": "hero_background"
+      },
+      {
+        "url": "https://images.pexels.com/photos/31002100/pexels-photo-31002100.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Futuristic Japanese neon alley with deep shadows and turquoise light",
+        "category": "section_banner"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1777730039560-fcf332c7f756?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxqYXBhbmVzZSUyMGFuaW1lJTIwY2hhcmFjdGVyJTIwbmVvbnxlbnwwfHx8fDE3OTc4MjcyNzV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Manga character illustration backdrop in moody neon restaurant",
+        "category": "fan_art_and_community"
+      }
+    ],
+    "talent_portraits": [
+      {
+        "id": "talent-1",
+        "name": "Kiyomi Chrono",
+        "japanese_name": "清見クロノ",
+        "title": "Time Rift Hacker & Lead Vocalist",
+        "generation": "GENESIS: 01",
+        "theme_color": "#00F0FF",
+        "avatar_url": "https://images.pexels.com/photos/18076558/pexels-photo-18076558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "stats": { "subscribers": "845K", "debut": "2024.03.15", "signature_track": "Chrono Resonance" },
+        "bio": "Hacker penjelajah garis waktu masa depan yang terdampar di Jakarta cyber era 2099. Dikenal dengan vokal berdaya ledak tinggi dan gameplay FPS kelas predator."
+      },
+      {
+        "id": "talent-2",
+        "name": "Moriko Scarlet",
+        "japanese_name": "森子スカーレット",
+        "title": "Crimson Kitsune Shrine Priestess",
+        "generation": "GENESIS: 01",
+        "theme_color": "#FF1744",
+        "avatar_url": "https://images.unsplash.com/photo-1677143016687-8dbb7e71db08?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxhbmltZSUyMGN5YmVyJTIwbmVvbiUyMHBvcnRyYWl0JTIwYWVzdGhldGljfGVufDB8fHx8MTc5NzgyNzI2OXww&ixlib=rb-4.1.0&q=85",
+        "stats": { "subscribers": "620K", "debut": "2024.03.20", "signature_track": "Ayakashi Dance" },
+        "bio": "Rubah penjaga kuil shinto neon Shinjuku yang gemar ASMR, horror gaming, dan cover lagu rock tradisional Jepang."
+      },
+      {
+        "id": "talent-3",
+        "name": "Rei Vespera",
+        "japanese_name": "零・ヴェスペラ",
+        "title": "Abyssal Android Operatic Diva",
+        "generation": "GENESIS: 01",
+        "theme_color": "#A855F7",
+        "avatar_url": "https://images.unsplash.com/photo-1574388628724-c8319d449336?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxhbmltZSUyMGN5YmVyJTIwbmVvbiUyMHBvcnRyYWl0JTIwYWVzdGhldGljfGVufDB8fHx8MTc5NzgyNzI2OXww&ixlib=rb-4.1.0&q=85",
+        "stats": { "subscribers": "512K", "debut": "2024.04.01", "signature_track": "Sub-Zero Lullaby" },
+        "bio": "Android purwarupa militer yang menemukan jiwa melalui nada piano dan melodi melankolis. Spesialis talkshow larut malam dan piano zatsudan."
+      },
+      {
+        "id": "talent-4",
+        "name": "Astraea Nova",
+        "japanese_name": "アストレア・ノヴァ",
+        "title": "Stellar Navigator & EDM Producer",
+        "generation": "NEO: 02",
+        "theme_color": "#FFB300",
+        "avatar_url": "https://images.pexels.com/photos/8108305/pexels-photo-8108305.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "stats": { "subscribers": "410K", "debut": "2024.10.12", "signature_track": "Galactic Overdrive" },
+        "bio": "Gadis kosmik energik pencipta ketukan synthesizer cepat. Raja live karaoke maraton 12 jam dengan stamina tanpa batas."
+      },
+      {
+        "id": "talent-5",
+        "name": "Sora Kagehiko",
+        "japanese_name": "空 影彦",
+        "title": "Cyber Ninja Detective",
+        "generation": "NEO: 02",
+        "theme_color": "#00E676",
+        "avatar_url": "https://images.unsplash.com/photo-1587930734782-4fe289d9ea8f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxhbmltZSUyMGN5YmVyJTIwbmVvbiUyMHBvcnRyYWl0JTIwYWVzdGhldGljfGVufDB8fHx8MTc5NzgyNzI2OXww&ixlib=rb-4.1.0&q=85",
+        "stats": { "subscribers": "385K", "debut": "2024.11.01", "signature_track": "Shadow Daggers" },
+        "bio": "Detektif bayangan yang membongkar konspirasi korporat mega di internet. Ahli game strategi, teka-teki, dan kolaborasi heboh."
+      }
+    ],
+    "merchandise_goods": [
+      {
+        "id": "shop-01",
+        "name": "Kiyomi Chrono 1st Solo Live 'TIMELAPSE' Acrylic Stand Set",
+        "japanese_name": "清見クロノ 1stライブ アクリルスタンド",
+        "price": "Rp 249.000",
+        "category": "Acrylic / Goods",
+        "badge": "LIMITED PRE-ORDER",
+        "image": "https://images.pexels.com/photos/18076558/pexels-photo-18076558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "id": "shop-02",
+        "name": "Moriko Scarlet Ayakashi Sukajan Embroidered Jacket (Obsidian Black)",
+        "japanese_name": "森子 妖刺繍スカジャン",
+        "price": "Rp 899.000",
+        "category": "Apparel",
+        "badge": "HOT ITEM",
+        "image": "https://images.unsplash.com/photo-1677143016687-8dbb7e71db08?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxhbmltZSUyMGN5YmVyJTIwbmVvbiUyMHBvcnRyYWl0JTIwYWVzdGhldGljfGVufDB8fHx8MTc5NzgyNzI2OXww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "shop-03",
+        "name": "GENESIS:01 Original Soundtrack 'DIMENSION BREAKER' Vinyl Boxset",
+        "japanese_name": "1期生 オリジナルアナログ盤BOX",
+        "price": "Rp 549.000",
+        "category": "Music & Audio",
+        "badge": "EXCLUSIVE",
+        "image": "https://images.unsplash.com/photo-1556856425-366d6618905d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxqYXBhbmVzZSUyMGFuaW1lJTIwY2hhcmFjdGVyJTIwbmVvbnxlbnwwfHx8fDE3OTc4MjcyNzV8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "id": "shop-04",
+        "name": "VALKYRIE.ID Official Cyberpunk Deskmat XXL (900x400mm)",
+        "japanese_name": "公式サイバーパンク特大デスクマット",
+        "price": "Rp 189.000",
+        "category": "Accessories",
+        "badge": "READY STOCK",
+        "image": "https://images.unsplash.com/photo-1536901766856-5d45744cd180?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjB0b2t5byUyMG5lb24lMjBhbGxleXxlbnwwfHx8fDE3OTc4MjcyNzV8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "navigation_and_pages": [
+    { "id": "home", "label": "Beranda", "kanji": "ホーム", "path": "/" },
+    { "id": "talents", "label": "Talenta / Member", "kanji": "タレント", "path": "/talents" },
+    { "id": "news", "label": "Berita & Pengumuman", "kanji": "ニュース", "path": "/news" },
+    { "id": "shop", "label": "Official Goods", "kanji": "ショップ", "path": "/shop" },
+    { "id": "music", "label": "Diskografi & MV", "kanji": "ミュージック", "path": "/music" },
+    { "id": "audition", "label": "Audisi VTuber", "kanji": "オーディション", "path": "/audition" },
+    { "id": "community", "label": "Komunitas Fan", "kanji": "ファンハブ", "path": "/community" },
+    { "id": "admin", "label": "CMS Admin", "kanji": "管理者", "path": "/admin", "is_special": true }
+  ],
+  "features_breakdown": {
+    "kinetic_hero": {
+      "masked_reveal": "Line-by-line staggered text reveal with high-impact Syne font and Japanese kana watermarks",
+      "status_badge": "LIVE ON AIR ticker with pulsing red recording beacon & viewer count",
+      "cta_group": "Primary neon pill CTA 'Jelajahi Talenta' + Secondary outline CTA 'Dengarkan Single Terbaru'",
+      "quick_metric_strip": "1.2M+ Total Fans, 5 VTubers Aktif, 45+ Original Singles, 150M+ YouTube Views"
+    },
+    "talent_roster_system": {
+      "filters": ["Semua Talenta", "GENESIS: 01", "NEO: 02", "Sedang Streaming"],
+      "card_interaction": "Hover triggers character signature color border glow, Kanji reveal, soundwave icon animation, and quick links to YouTube, X (Twitter), TikTok",
+      "modal_detail": "Comprehensive modal or slide-over with Voice Samples (play button with waveform), Lore History, Official Hashtags (#KiyoLive, #MoriArt, etc.), Schedule streaming mingguan, and Discography preview"
+    },
+    "merchandise_shop": {
+      "view_modes": "Grid view with instant category filters and currency in Indonesian Rupiah (IDR)",
+      "interactive_modal": "Product detail with image zoom, variant picker (Size: S/M/L/XL), and dummy Add-to-Cart with Sonner toast alert"
+    },
+    "news_announcements": {
+      "categories": ["Debut", "Merchandise", "Live Concert", "Pembaruan Kebijakan", "Streaming Spesial"],
+      "layout": "Featured spotlight story + 3-column asymmetric bento news feed with dates and read-time"
+    },
+    "music_mv_hub": {
+      "audio_previewer": "Interactive music player widget with play/pause, simulated progress scrubber, and Spotify / Apple Music / YouTube MV links"
+    },
+    "audition_portal": {
+      "status": "BATCH 03 OPEN: 'THE ECHO OF STARS'",
+      "requirements": ["Usia 18+ tahun", "Kemampuan streaming konsisten min. 3x seminggu", "Bakat vokal, gaming, atau komedi", "Bahasa Indonesia & dasar Jepang/Inggris"],
+      "interactive_form": "Multi-step audition application form with nickname, portfolio link, voice clip URL, and motivations"
+    },
+    "fan_community_section": {
+      "fanart_showcase": "Curated fanart grid with artist credits, likes counter, and Twitter/X tag link",
+      "fan_message_wall": "Live interactive fan cheer submission board where fans can post supportive messages with VTuber badges"
+    },
+    "admin_cms_control_panel": {
+      "overview": "Sleek, dark command center that allows the website owner to modify website configuration in real-time with localStorage persistence and export/import JSON capability.",
+      "editable_sections": [
+        "Identitas Agensi: Nama Brand, Slogan, Logo URL, Teks Berjalan (Marquee)",
+        "Warna Tema & Estetika: Warna Utama (Cyan), Warna Sekunder (Crimson), Background Accent",
+        "Pengelolaan Talenta: Tambah/Edit/Hapus VTuber, Ganti Nama, Bio, Statistik, Link YouTube, Warna Tema, Foto",
+        "Pengelolaan Berita: Publikasikan pengumuman baru, ganti status kategori",
+        "Pengelolaan Shop Goods: Tambah item merchandise, ubah harga, stok, dan gambar",
+        "Status Audisi: Buka / Tutup portal audisi dengan sakelar toggle satu klik"
+      ]
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 sm:py-28 lg:py-32",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8",
+    "cards": "p-6 sm:p-8 rounded-xl bg-[#0E131F]/90 border border-white/10 hover:border-cyan-400/50 transition-all duration-300"
+  },
+  "motion_and_animations": {
+    "marquee": "react-fast-marquee smooth continuous drift with Japanese text 'ヴァルキリープロダクション 次世代バーチャルアイドル // VIRTUAL TALENT AGENCY INDONESIA // ON AIR 24/7'",
+    "hover_states": "Crisp scale-102 with border illumination and subtle backdrop saturation boost",
+    "hero_reveal": "Framer motion staggered entrance with character silhouettes sliding in"
+  },
+  "instructions_to_main_agent": [
+    "Build the complete application inside /app/frontend using React (JS/JSX).",
+    "Ensure the visual aesthetic strictly adheres to 'Modern Japanese VTuber Agency – Dark Anime Aesthetic' with dark void backgrounds (#06070B), cyber cyan (#00F0FF) and neon crimson (#FF1744) accents, kanji typography overlays, and crisp borders.",
+    "Implement mock persistent state in localStorage so the Admin CMS can immediately update site name, logo, marquee, talents, news, shop items, and theme colors across the entire website without page reload.",
+    "Include an audio/voice player simulation for VTubers (playing short synthesized or ambient soundwave visualizer) to evoke authentic Hololive ID agency immersion.",
+    "Provide a working shopping cart simulation (Drawer/Modal) with toast feedback via Sonner.",
+    "Provide an Audition submission flow with validation and success state.",
+    "Include a Fan Message Wall where users can post cheers for their favorite VTuber with instant update.",
+    "Ensure all buttons, tabs, inputs, and links have explicit 'data-testid' attributes for robust automated testing."
+  ]
+}
