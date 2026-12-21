@@ -3,7 +3,7 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Heart, Send } from "lucide-react";
 import { toast } from "sonner";
 import { api, fileUrl } from "@/lib/api";
-import { Reveal, KineticTitle, SectionHeading } from "@/components/Reveal";
+import { Reveal, KineticTitle, SectionHeading } from "@/components/ui/Reveal";
 
 const FANART_CAPTIONS = ["Fan Art Showcase", "Illustration Corner", "Community Gallery", "Creative Hub", "Art Wall", "Fan Spotlight"];
 
