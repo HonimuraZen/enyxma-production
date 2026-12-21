@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "@clerk/react";
-import { useQuery } from "@tanstack/react-query";
 import { LayoutDashboard, Users, Mic2, Newspaper, ShoppingBag, Music, UserCheck, MessageSquareHeart, Settings2, LogIn, ShieldAlert } from "lucide-react";
 import { api } from "@/lib/api";
 import OverviewPanel from "./OverviewPanel";
