@@ -1,0 +1,18 @@
+# The site is a Create React App (via CRACO) project in the frontend/ folder,
+# installed with Yarn 1 (see "packageManager" in frontend/package.json).
+[build]
+  base = "frontend"
+  # Install dependencies explicitly so the build also works when the build
+  # environment hasn't installed them beforehand (e.g. CLI-driven deploys).
+  command = "yarn install --frozen-lockfile && yarn build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# The app uses client-side routing (React Router BrowserRouter), so every
+# path that isn't a real file must serve index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
