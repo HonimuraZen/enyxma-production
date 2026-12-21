@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { X, ShoppingBag, Plus, Check } from "lucide-react";
 import { toast } from "sonner";
 import { api, fileUrl, rupiah } from "@/lib/api";
-import { Reveal, KineticTitle } from "@/components/Reveal";
+import { Reveal, KineticTitle } from "@/components/ui/Reveal";
 import { useCart } from "@/context/CartContext";
 
 export default function Shop() {
