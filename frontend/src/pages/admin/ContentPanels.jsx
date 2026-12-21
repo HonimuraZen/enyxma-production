@@ -86,7 +86,7 @@ export function TalentsPanel() {
       wide
       defaults={{ name: "", jp_name: "", title: "", generation: "GENESIS: 01", theme_color: "#00F0FF", avatar_url: "", bio: "", subscribers: "", debut: "", signature_track: "", youtube_url: "", twitter_url: "", tiktok_url: "", hashtags: [], schedule: [], voice_sample_url: "", featured: true, order: 99, active: true }}
       fields={[
-        { key: "name", label: "Nama Panggangan", type: "text", placeholder: "cth. Kiyomi Chrono" },
+        { key: "name", label: "Nama Panggilan", type: "text", placeholder: "cth. Kiyomi Chrono" },
         { key: "jp_name", label: "Nama Jepang", type: "text", placeholder: "清見クロノ" },
         { key: "title", label: "Gelar / Tipe Karakter", type: "text" },
         { key: "generation", label: "Generasi", type: "text", placeholder: "GENESIS: 01" },
