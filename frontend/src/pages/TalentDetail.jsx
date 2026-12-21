@@ -4,7 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowLeft, Youtube, Twitter, Music2, CalendarDays, Hash, Clock, Sparkles } from "lucide-react";
 import { api, fileUrl, rupiah, fmtDate } from "@/lib/api";
-import { Reveal } from "@/components/Reveal";
+import { Reveal } from "@/components/ui/Reveal";
 
 function Waveform({ color, playing }) {
   return (
