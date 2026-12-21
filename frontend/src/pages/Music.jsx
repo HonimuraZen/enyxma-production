@@ -3,7 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { Play, Pause, Youtube, Music2, Apple } from "lucide-react";
 import { api, fileUrl } from "@/lib/api";
-import { Reveal, KineticTitle } from "@/components/Reveal";
+import { Reveal, KineticTitle } from "@/components/ui/Reveal";
 
 export default function Music() {
   const { data: tracks = [] } = useQuery({ queryKey: ["tracks"], queryFn: async () => (await api.get("/tracks")).data });
