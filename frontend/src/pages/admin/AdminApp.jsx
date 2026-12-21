@@ -4,7 +4,7 @@ import { useAuth } from "@clerk/react";
 import { LayoutDashboard, Users, Mic2, Newspaper, ShoppingBag, Music, UserCheck, MessageSquareHeart, Settings2, LogIn, ShieldAlert } from "lucide-react";
 import { api } from "@/lib/api";
 import OverviewPanel from "./OverviewPanel";
-import IdentityPanel from "./IndentityPanel";
+import IdentityPanel from "./IdentityPanel";
 import { TalentsPanel } from "./ContentPanels";
 import { NewsPanel, ShopPanel, MusicPanel } from "./ContentPanels";
 import AuditionPanel from "./AuditionPanel";
