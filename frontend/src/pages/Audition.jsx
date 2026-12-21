@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight, Check, Radio, Send, PartyPopper, Clock, Gamepad2
 import { toast } from "sonner";
 import { api } from "@/lib/api";
 import { useSite } from "@/context/SiteContext";
-import { Reveal, KineticTitle } from "@/components/Reveal";
+import { Reveal, KineticTitle } from "@/components/ui/Reveal";
 
 const TALENT_FIELDS = [
   { id: "Vokal", icon: Mic },
